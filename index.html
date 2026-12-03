@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="ca-valencia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d94141">
+<meta name="description" content="El Nadal sona a MRN. Les cançons i els records nadalencs del CEIP Mestre Rafael Noguera de Daimús.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>El Nadal sona a MRN · CEIP Mestre Rafael Noguera</title>
+<style>
+:root{
+  --bg:#fff8ef;
+  --bg2:#fff1d6;
+  --panel:#ffffff;
+  --ink:#28413b;
+  --muted:#5d766f;
+  --red:#e04848;
+  --red-dark:#c83737;
+  --green:#2ea86e;
+  --green-dark:#238458;
+  --gold:#ffcb47;
+  --gold-soft:#ffe59a;
+  --sky:#dff6ff;
+  --line:#e9dcc5;
+  --shadow:0 18px 40px rgba(163,99,52,.12);
+  --radius:24px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(255,203,71,.33) 0 90px, transparent 91px),
+    radial-gradient(circle at 92% 18%, rgba(223,246,255,.95) 0 110px, transparent 111px),
+    radial-gradient(circle at 88% 84%, rgba(46,168,110,.13) 0 100px, transparent 101px),
+    linear-gradient(180deg,var(--bg) 0%, #fffdf8 45%, var(--bg2) 100%);
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+button,a{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:3px solid #2a75ff;outline-offset:4px}
+[hidden]{display:none!important}
+.skip{position:absolute;left:12px;top:-100px;background:#fff;color:#111;padding:10px 14px;border-radius:12px;z-index:20;box-shadow:var(--shadow)}
+.skip:focus{top:12px}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+.top{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:18px 0;
+}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:14px;letter-spacing:.02em}
+.brand small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.mark{
+  width:50px;height:50px;border-radius:16px;
+  display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--red),#ff7a59);
+  color:#fff;font-weight:900;box-shadow:var(--shadow)
+}
+.top button,.plain,.secondary{
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--ink);
+  border-radius:999px;
+  padding:12px 16px;
+  display:inline-flex;align-items:center;gap:8px;
+  box-shadow:0 8px 20px rgba(86,72,48,.06)
+}
+.top button:hover,.plain:hover,.secondary:hover{transform:translateY(-1px);background:#fffefb}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;padding:26px 0 42px}
+.hero-card{
+  background:rgba(255,255,255,.76);
+  border:1px solid rgba(255,255,255,.85);
+  border-radius:34px;
+  box-shadow:var(--shadow);
+  padding:34px;
+  backdrop-filter:blur(6px)
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff3d1;border:1px solid #ffe8a8;color:#9b6a00;
+  padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em
+}
+.eyebrow::before{content:"★";color:#ffb600}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(42px,7vw,84px);line-height:.96;letter-spacing:-.04em;margin:18px 0 18px;color:#cf3434}
+h1 span{color:var(--green-dark)}
+.tagline{font-size:23px;font-weight:800;color:#1f6f58;margin-bottom:16px}
+.lead{font-size:18px;max-width:570px;color:var(--muted);margin-bottom:24px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.primary{
+  border:0;border-radius:999px;padding:15px 22px;
+  background:linear-gradient(135deg,var(--red),#ff7d5c);
+  color:#fff;font-weight:800;box-shadow:0 16px 24px rgba(224,72,72,.28);
+  display:inline-flex;align-items:center;gap:10px
+}
+.primary:hover{transform:translateY(-1px);filter:brightness(1.03)}
+.secondary{font-weight:700}
+.icon{width:18px;height:18px;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.playicon{fill:currentColor;stroke:none}
+.art-shell{
+  background:linear-gradient(180deg,#ffffff 0%, #fff7ea 100%);
+  border:1px solid #f8e9ce;border-radius:34px;padding:18px;box-shadow:var(--shadow)
+}
+.art-caption{text-align:center;color:#ad7e1a;font-size:12px;font-weight:700;letter-spacing:.08em;margin-top:8px}
+.section{padding:12px 0 32px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:16px}
+h2{font-size:clamp(28px,4vw,46px);line-height:1.08;letter-spacing:-.03em;color:#d03c3c;margin-top:10px}
+.sub{color:var(--muted);max-width:720px;font-size:15px;margin-top:8px}
+.player{
+  background:linear-gradient(180deg,#ffffff 0%, #fff8ee 100%);
+  border:1px solid #f0e2c9;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)
+}
+.screen{
+  aspect-ratio:16/9;position:relative;display:grid;place-items:center;overflow:hidden;
+  background:
+    radial-gradient(circle at 14% 18%, rgba(255,203,71,.45) 0 56px, transparent 57px),
+    radial-gradient(circle at 90% 12%, rgba(46,168,110,.22) 0 78px, transparent 79px),
+    radial-gradient(circle at 84% 82%, rgba(224,72,72,.16) 0 88px, transparent 89px),
+    linear-gradient(135deg,#fff8ec 0%, #f5fffb 100%)
+}
+.screen:before,.screen:after{content:"";position:absolute;border-radius:50%;opacity:.22}
+.screen:before{width:140px;height:140px;background:#ffcd4a;left:-24px;bottom:-30px}
+.screen:after{width:180px;height:180px;background:#bfefff;right:-40px;top:-40px}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+.screen-intro{position:relative;z-index:1;text-align:center;padding:26px;max-width:560px}
+.play-big{
+  width:88px;height:88px;border-radius:50%;border:0;
+  background:linear-gradient(135deg,var(--green),#52c98a);color:#fff;
+  display:inline-grid;place-items:center;font-size:32px;padding-left:6px;
+  box-shadow:0 0 0 12px rgba(46,168,110,.14),0 16px 24px rgba(46,168,110,.24);
+  margin:0 0 18px
+}
+.screen-intro h3{font-size:34px;color:#db4444;margin-bottom:6px}
+.screen-intro p{font-size:15px;color:var(--muted)}
+.player-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;flex-wrap:wrap;background:#fff}
+.now{font-size:15px;font-weight:800;color:#1d6d56}
+.player-links{display:flex;gap:10px;flex-wrap:wrap}
+.player-links a,.player-links button{border:0;background:none;padding:6px;color:#cf3434;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.archive{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.track{
+  background:#fff;border:1px solid #f1e3c8;border-radius:20px;overflow:hidden;
+  box-shadow:0 8px 20px rgba(117,89,41,.06);transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease
+}
+.track:hover{transform:translateY(-3px);box-shadow:0 16px 26px rgba(117,89,41,.12)}
+.track.active{border-color:#ffcb47;box-shadow:0 16px 28px rgba(255,203,71,.25)}
+.cover{
+  aspect-ratio:1.5;position:relative;overflow:hidden;display:grid;place-items:center;background:var(--cover)
+}
+.cover:before{content:"";position:absolute;inset:12px;border:2px dashed rgba(255,255,255,.5);border-radius:16px}
+.cover:after{content:"✦ ✦ ✦";position:absolute;top:12px;left:16px;color:rgba(255,255,255,.9);font-size:14px;letter-spacing:4px}
+.disc{
+  width:104px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;transform:rotate(-12deg);
+  background:repeating-radial-gradient(circle,#202020 0 4px,#353535 4px 6px,#232323 6px 10px);
+  box-shadow:12px 14px 22px rgba(0,0,0,.18)
+}
+.disc span{
+  width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#fff4c9;
+  color:#c83737;font-size:15px;font-weight:900;border:3px solid #ffd45d
+}
+.track-body{padding:14px}
+.track h3{font-size:15px;line-height:1.3;color:#21483e;overflow-wrap:anywhere}.track{display:flex;flex-direction:column}.track-body{flex:1;display:flex;flex-direction:column}.track-actions{margin-top:auto!important;padding-top:12px}.disc span{width:44px;height:44px}.player-error{position:relative;z-index:3;text-align:center;padding:22px;max-width:560px}.player-error a{display:inline-flex;margin-top:12px}.screen #yt-host{position:absolute;inset:0;width:100%;height:100%}
+.track small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.track-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}
+.track-actions button{
+  border:0;background:linear-gradient(135deg,var(--green),#52c98a);color:#fff;
+  border-radius:999px;padding:9px 13px;font-size:12px;font-weight:800;box-shadow:0 8px 18px rgba(46,168,110,.2)
+}
+.track-actions button:hover{filter:brightness(1.04)}
+.track-actions a{font-size:12px;color:#cf3434;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.new{
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:linear-gradient(135deg,#ffefb9 0%, #ffffff 46%, #e7fff2 100%);
+  border:1px solid #f3e3b4;border-radius:28px;padding:28px 30px;box-shadow:var(--shadow)
+}
+.new h2{color:#db4444}.new p{color:var(--muted);margin-top:10px;max-width:700px}.new strong{color:#1f6f58}
+.new-symbol{font-size:68px;line-height:1;color:#ffbf2f;filter:drop-shadow(0 6px 10px rgba(255,191,47,.28))}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:28px 0 40px;color:var(--muted);font-size:13px}
+.foot a{color:#c83737;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#21483e;color:#fff;border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);z-index:50;max-width:90vw}
+@media (max-width: 920px){
+  .hero{grid-template-columns:1fr;gap:20px}
+  .archive{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width: 680px){
+  .wrap{padding:0 16px}
+  .top{padding:14px 0}
+  .hero-card{padding:24px}
+  h1{font-size:clamp(40px,15vw,64px)}
+  .lead{font-size:16px}
+  .screen-intro h3{font-size:28px}
+  .archive{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .section-head{flex-direction:column;align-items:start}
+  .new{padding:22px;align-items:flex-start}
+  .new-symbol{font-size:44px}
+}
+@media (max-width: 420px){
+  .brand{font-size:12px}
+  .mark{width:44px;height:44px}
+  .track-body{padding:12px}
+  .track-actions{flex-direction:column;align-items:start}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.track,.top button,.plain,.secondary,.primary{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#reproductor">Ves al reproductor</a>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l14-8z"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M6 11H4v10h16V11h-2"/></symbol>
+</svg>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="https://portal.edu.gva.es/mrn/" target="_blank" rel="noopener">
+      <span class="mark" aria-hidden="true">MRN</span>
+      <span>CEIP MESTRE RAFAEL NOGUERA<small>Daimús · La nostra escola</small></span>
+    </a>
+    <button type="button" id="share"><svg class="icon"><use href="#i-share"/></svg> Compartir</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-card">
+        <div class="eyebrow">La col·lecció musical de Nadal</div>
+        <h1>El Nadal sona a <span>MRN</span></h1>
+        <p class="tagline">Cada cançó, un record. Cada Nadal, una història.</p>
+        <p class="lead">Tornem a cantar les nadales de la nostra escola! Un viatge ple de música, somriures i records per a gaudir en família i a l’aula.</p>
+        <div class="actions">
+          <button class="primary" id="start"><svg class="icon playicon"><use href="#i-play"/></svg> Reproduir totes</button>
+          <a class="secondary" href="https://www.youtube.com/playlist?list=PL9-qWceK92go5PgAytO8DZJdU9juGKefW" target="_blank" rel="noopener">Obrir en YouTube <svg class="icon"><use href="#i-external"/></svg></a>
+        </div>
+      </div>
+
+      <div class="art-shell">
+        <svg viewBox="0 0 520 420" width="100%" height="auto" role="img" aria-label="Il·lustració nadalenca alegre amb arbre, música i decoració" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bgcard" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff6dc"/>
+              <stop offset="1" stop-color="#ffffff"/>
+            </linearGradient>
+            <linearGradient id="tree" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2db06f"/>
+              <stop offset="1" stop-color="#1d8556"/>
+            </linearGradient>
+            <linearGradient id="sleeve" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ea5252"/>
+              <stop offset="1" stop-color="#ff8a5c"/>
+            </linearGradient>
+            <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffe69b"/>
+              <stop offset="1" stop-color="#ffc940"/>
+            </linearGradient>
+          </defs>
+          <rect x="10" y="10" width="500" height="400" rx="34" fill="url(#bgcard)" stroke="#f2e1bb"/>
+          <circle cx="82" cy="70" r="28" fill="#dff6ff"/>
+          <circle cx="450" cy="84" r="38" fill="#fff0bd"/>
+          <g fill="#ffcb47">
+            <path d="M83 45l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z"/>
+            <path d="M451 51l4 8 9 2-7 7 2 9-8-4-8 4 2-9-7-7 9-2z"/>
+          </g>
+          <g transform="translate(38 78)">
+            <rect x="0" y="0" width="210" height="250" rx="20" fill="url(#sleeve)"/>
+            <rect x="14" y="14" width="182" height="222" rx="14" fill="none" stroke="rgba(255,255,255,.55)" stroke-dasharray="8 6"/>
+            <text x="105" y="46" text-anchor="middle" fill="#fff7e8" font-size="15" font-weight="700">CEIP MRN · DAIMÚS</text>
+            <g transform="translate(42 58)">
+              <path d="M63 0l-42 62h20l-33 46h24L0 154h126l-32-46h24L85 62h20z" fill="url(#tree)"/>
+              <rect x="56" y="154" width="14" height="26" rx="4" fill="#7f5631"/>
+              <g fill="#ffd34d">
+                <circle cx="30" cy="70" r="5"/><circle cx="88" cy="84" r="5"/><circle cx="52" cy="111" r="5"/><circle cx="78" cy="125" r="5"/><circle cx="36" cy="135" r="5"/>
+              </g>
+              <path d="M63 -10l6 12 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#ffd34d"/>
+            </g>
+            <text x="105" y="220" text-anchor="middle" fill="#ffffff" font-size="28" font-weight="800">Nadal al MRN</text>
+            <text x="105" y="242" text-anchor="middle" fill="#fff3cf" font-size="12">Cançons, records i il·lusió</text>
+          </g>
+          <g transform="translate(260 62)">
+            <circle cx="125" cy="125" r="110" fill="#24302d"/>
+            <g fill="none" stroke="#4a5652" opacity=".5">
+              <circle cx="125" cy="125" r="98"/><circle cx="125" cy="125" r="88"/><circle cx="125" cy="125" r="78"/><circle cx="125" cy="125" r="68"/><circle cx="125" cy="125" r="58"/>
+            </g>
+            <circle cx="125" cy="125" r="40" fill="url(#gold)"/>
+            <circle cx="125" cy="125" r="7" fill="#30433e"/>
+            <text x="125" y="118" text-anchor="middle" fill="#c53e3e" font-size="18" font-weight="800">MRN</text>
+            <text x="125" y="138" text-anchor="middle" fill="#3d5b53" font-size="10" font-weight="700">NADAL</text>
+            <path d="M212 64c18 0 35 8 48 22" fill="none" stroke="#e04848" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="262" cy="89" r="14" fill="#e04848"/>
+          </g>
+          <g fill="#2ea86e" opacity=".2">
+            <circle cx="394" cy="308" r="46"/><circle cx="458" cy="318" r="24"/>
+          </g>
+          <g fill="#e04848" opacity=".18">
+            <circle cx="62" cy="330" r="38"/><circle cx="108" cy="350" r="18"/>
+          </g>
+        </svg>
+        <div class="art-caption">MÚSICA, ESCOLA I NADAL</div>
+      </div>
+    </section>
+
+    <section class="section" id="reproductor">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">01 · Escolta i gaudeix</div>
+          <h2>La ràdio de Nadal</h2>
+          <p class="sub">La llista oficial de YouTube, sempre preparada per a sonar a l’aula, a casa o al festival.</p>
+        </div>
+      </div>
+      <div class="player">
+        <div class="screen" id="screen">
+          <div class="screen-intro">
+            <button type="button" class="play-big" id="playScreen" aria-label="Reproduir la llista de Nadal">▶</button>
+            <h3>Que comence la festa!</h3>
+            <p>En prémer el botó, es carregarà el reproductor de YouTube amb la llista de Nadales del MRN.</p>
+          </div>
+        </div>
+        <div class="player-foot">
+          <span class="now" id="now" aria-live="polite">Llista de reproducció · Nadals MRN</span>
+          <div class="player-links">
+            <button id="stop" hidden type="button">Tancar reproductor</button>
+            <a id="direct" href="https://www.youtube.com/playlist?list=PL9-qWceK92go5PgAytO8DZJdU9juGKefW" target="_blank" rel="noopener">Obrir la llista en YouTube ↗</a>
+          </div>
+        </div>
+      </div>
+      <p class="note">Si algun vídeo no es pot reproduir ací, obri la llista en YouTube. El reproductor només es carrega quan tries una cançó.</p>
+    </section>
+
+    <section class="section" id="records">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">02 · Records del col·le</div>
+          <h2>Un Nadal per recordar</h2>
+          <p class="sub">Les 13 nadales de la nostra col·lecció. Tria la teua preferida i torna a viure la màgia del Nadal al MRN.</p>
+        </div>
+        <button class="plain" id="again" type="button">▶ Tota la col·lecció</button>
+      </div>
+      <div class="archive" id="archive"></div>
+      <noscript><p>Activa JavaScript per a veure els records o obri la llista de YouTube.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div>CEIP Mestre Rafael Noguera · Daimús<br>Fet amb il·lusió per a compartir el Nadal.</div>
+    <div><a href="https://portal.edu.gva.es/mrn/" target="_blank" rel="noopener">Web del centre</a> · <a href="https://www.youtube.com/playlist?list=PL9-qWceK92go5PgAytO8DZJdU9juGKefW" target="_blank" rel="noopener">YouTube</a></div>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+'use strict';
+const PLAYLIST = 'PL9-qWceK92go5PgAytO8DZJdU9juGKefW';
+const PUBLIC_URL = 'https://ceipmrn.github.io/nadal/';
+// Ordre de la llista segons les captures del 03/12/2026. Si canvia l'ordre a YouTube, actualitza esta taula.
+const records = [
+ ['Ara que arriba Nadal, parem...', '5:40'],
+ ['Sols és gran qui és petit', '4:58'],
+ ['Quan estem tots junts sempre és Nadal+', '4:37'],
+ ["But It's Xmas CEIP MRN Daimús", '4:50'],
+ ['Quina és la màgia del Nadal?', '7:58'],
+ ['El meu Nadal fa oloreta a pastissets de moniato i aiguardent', ''],
+ ['XMAS TIME DAIMÚS', '4:20'],
+ ['Deures de Nadal', '4:48'],
+ ['Desitjos de Nadal Llançats 2016', '7:44'],
+ ['BOGERIES DEL NADAL', '4:35'],
+ ['Superpoders MRN', '5:30'],
+ ['Nadal Somriu', '5:20'],
+ ['Viu a cada Instant', '']
+];
+const colors = ['#ff8f70','#49c483','#ffcf5a','#5cc6ff','#ff7d8f','#7bd6b0','#ffa95d','#75d0ca','#f57b7b','#96c46a','#ffcf6f','#ee777c','#69cce3'];
+const $ = id => document.getElementById(id);
+const playlistUrl = 'https://www.youtube.com/playlist?list=' + PLAYLIST;
+const intro = $('screen').firstElementChild.cloneNode(true);
+let player=null, apiPromise=null, generation=0, selected=0, ready=false, ids=[];
+function api(){
+ if(window.YT && window.YT.Player) return Promise.resolve();
+ if(apiPromise) return apiPromise;
+ apiPromise=new Promise((resolve,reject)=>{
+  const tag=document.createElement('script'); tag.src='https://www.youtube.com/iframe_api';
+  const timer=setTimeout(()=>{tag.remove();reject(new Error('timeout'));},12000);
+  window.onYouTubeIframeAPIReady=()=>{clearTimeout(timer);resolve();};
+  tag.onerror=()=>{clearTimeout(timer);tag.remove();reject(new Error('network'));};
+  document.head.append(tag);
+ }).catch(e=>{apiPromise=null;throw e;});
+ return apiPromise;
+}
+function mark(index){
+ document.querySelectorAll('.track').forEach(el=>{const active=Number(el.dataset.index)===index;el.classList.toggle('active',active);el.querySelector('button').setAttribute('aria-pressed',String(active));});
+}
+function links(){
+ const direct=$('direct');
+ const id=ids[selected];
+ direct.href=id?'https://www.youtube.com/watch?v='+encodeURIComponent(id)+'&list='+PLAYLIST:playlistUrl;
+ direct.textContent=id?'Veure en YouTube ↗':'Obrir la llista en YouTube ↗';
+ document.querySelectorAll('.track a').forEach((a,i)=>{a.href=ids[i]?'https://www.youtube.com/watch?v='+encodeURIComponent(ids[i])+'&list='+PLAYLIST:playlistUrl;a.textContent=ids[i]?'YouTube ↗':'Llista ↗';});
+}
+function error(){
+ const box=document.createElement('div');box.className='player-error';
+ box.innerHTML='<h3>No s’ha pogut carregar el reproductor.</h3><p>Pots continuar escoltant les nadales en YouTube.</p><a class="primary" target="_blank" rel="noopener">Obrir en YouTube ↗</a>';
+ box.querySelector('a').href=$('direct').href;
+ generation++; if(player){try{player.destroy();}catch(e){}}player=null;ready=false;$('screen').replaceChildren(box);
+}
+function updateFromPlayer(e){
+ if(!ready||e.target!==player)return;
+ try{
+ const list=player.getPlaylist(); if(Array.isArray(list)&&list.length)ids=list;
+ const i=player.getPlaylistIndex();
+ if(Number.isInteger(i)&&i>=0){selected=i;mark(i);$('now').textContent=records[i]?.[0]||'Nadals MRN';}
+ links();
+ }catch(e){}
+}
+async function play(index=0,scroll=true){
+ selected=index;mark(index);$('now').textContent=records[index]?.[0]||'Llista de reproducció · Nadals MRN';$('stop').hidden=false;links();
+ if(scroll)$('reproductor').scrollIntoView({block:'start'});
+ if(ready&&player){try{player.playVideoAt(index);return;}catch(e){}}
+ const gen=++generation;
+ if(player){try{player.destroy();}catch(e){}}player=null;ready=false;
+ const loading=document.createElement('div');loading.className='screen-intro';loading.textContent='Carregant les nadales…';$('screen').replaceChildren(loading);
+ try{
+ await api();if(gen!==generation)return;
+ const host=document.createElement('div');host.id='yt-host';$('screen').replaceChildren(host);
+ const instance=new YT.Player(host,{width:'100%',height:'100%',host:'https://www.youtube-nocookie.com',playerVars:{playsinline:1,rel:0,origin:location.origin==='null'?undefined:location.origin},events:{
+  onReady:e=>{if(gen!==generation)return;player=e.target;ready=true;player.loadPlaylist({listType:'playlist',list:PLAYLIST,index:selected,startSeconds:0});},
+  onStateChange:e=>{if(gen===generation)updateFromPlayer(e);},
+  onError:e=>{if(gen===generation)error();}
+ }});player=instance;
+ setTimeout(()=>{if(gen===generation&&!ready)error();},15000);
+ }catch(e){if(gen===generation)error();}
+}
+function all(scroll=true){play(0,scroll);}
+$('start').addEventListener('click',()=>all());$('playScreen').addEventListener('click',()=>all(false));$('again').addEventListener('click',()=>all());
+$('stop').addEventListener('click',()=>{
+ generation++;if(player){try{player.destroy();}catch(e){}}player=null;ready=false;
+ $('screen').replaceChildren(intro.cloneNode(true));$('playScreen').addEventListener('click',()=>all(false));$('stop').hidden=true;$('now').textContent='Llista de reproducció · Nadals MRN';$('direct').href=playlistUrl;$('direct').textContent='Obrir la llista en YouTube ↗';mark(-1);$('playScreen').focus();
+});
+records.forEach(([title,duration],i)=>{
+ const article=document.createElement('article');article.className='track';article.dataset.index=i;
+ const cover=document.createElement('div');cover.className='cover';cover.style.setProperty('--cover',colors[i%colors.length]);cover.setAttribute('aria-hidden','true');cover.innerHTML='<div class="disc"><span>'+String(i+1).padStart(2,'0')+'</span></div>';
+ const body=document.createElement('div');body.className='track-body';const h=document.createElement('h3');h.textContent=title;
+ const sub=document.createElement('small');sub.textContent=duration?'♪ '+duration:'Nadala MRN';
+ const actions=document.createElement('div');actions.className='track-actions';const button=document.createElement('button');button.type='button';button.textContent='▶ Reproduir';button.setAttribute('aria-label','Reproduir '+title);button.setAttribute('aria-pressed','false');button.addEventListener('click',()=>play(i));
+ const a=document.createElement('a');a.textContent='Llista ↗';a.href=playlistUrl;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label','Obrir la llista en YouTube');actions.append(button,a);body.append(h,sub,actions);article.append(cover,body);$('archive').append(article);
+});
+let toastTimer;function message(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{$('toast').hidden=true;},3500);}
+$('share').addEventListener('click',async()=>{const url=PUBLIC_URL;try{if(navigator.share){await navigator.share({title:'El Nadal sona a MRN',text:'Cada cançó, un record. Cada Nadal, una història.',url});return;}if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(url);message('Enllaç copiat!');return;}}catch(e){if(e.name==='AbortError')return;}window.prompt('Copia l’enllaç per a compartir:',url);});
+</script>
+</body>
+</html>
